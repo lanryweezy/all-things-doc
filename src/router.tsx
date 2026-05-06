@@ -928,15 +928,6 @@ export const router = createBrowserRouter([
           </Suspense>
         ),
       },
-
-      {
-        path: 'pricing',
-        element: (
-          <Suspense fallback={<PageLoader />}>
-            <PricingPage />
-          </Suspense>
-        ),
-      },
       {
         path: 'terms',
         element: (

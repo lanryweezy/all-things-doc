@@ -58,12 +58,6 @@ export const Header: React.FC<HeaderProps> = ({ goHome, activeTool }) => {
           >
             Pricing
           </Link>
-          <Link
-            to="/pricing"
-            className="text-sm font-medium text-slate-500 hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors mr-4"
-          >
-            Pricing
-          </Link>
           {deferredPrompt && (
             <button
               onClick={handleInstallClick}
