@@ -3,7 +3,6 @@ import { Layers, Download } from 'lucide-react';
 import { ToolID, BeforeInstallPromptEvent } from '../types';
 import { TOOLS } from '../constants';
 import { Link } from 'react-router-dom';
-import { Link } from 'react-router-dom';
 
 interface HeaderProps {
   goHome: () => void;
