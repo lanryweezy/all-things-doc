@@ -3,7 +3,6 @@ import { Layers, Download } from 'lucide-react';
 import { ToolID, BeforeInstallPromptEvent } from '../types';
 import { TOOLS } from '../constants';
 import { Link } from 'react-router-dom';
-import { Link } from 'react-router-dom';
 
 interface HeaderProps {
   goHome: () => void;
@@ -53,12 +52,6 @@ export const Header: React.FC<HeaderProps> = ({ goHome, activeTool }) => {
         </a>
 
         <nav className="flex items-center space-x-4">
-          <Link
-            to="/pricing"
-            className="text-sm font-medium text-slate-500 hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors mr-4"
-          >
-            Pricing
-          </Link>
           <Link
             to="/pricing"
             className="text-sm font-medium text-slate-500 hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors mr-4"

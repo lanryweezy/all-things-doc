@@ -354,6 +354,332 @@ const PricingPage: React.FC = () => {
                     Custom
                   </td>
                 </tr>
+                {/* Applications Section */}
+                <tr>
+                  <td
+                    colSpan={4}
+                    className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 bg-slate-50 dark:bg-slate-800/50 font-bold text-doc-slate dark:text-white"
+                  >
+                    Applications
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Web
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Desktop
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Mobile
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+
+                {/* Security Section */}
+                <tr>
+                  <td
+                    colSpan={4}
+                    className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 bg-slate-50 dark:bg-slate-800/50 font-bold text-doc-slate dark:text-white"
+                  >
+                    Security
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Secure HTTPs connection
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    ISO27001 certified
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Single Sign On (SSO)
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Regional file processing
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    7 regions
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    13 regions
+                  </td>
+                </tr>
+
+                {/* Other Products Section */}
+                <tr>
+                  <td
+                    colSpan={4}
+                    className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 bg-slate-50 dark:bg-slate-800/50 font-bold text-doc-slate dark:text-white"
+                  >
+                    Other Products
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    colSpan={4}
+                    className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 font-semibold text-doc-slate dark:text-white"
+                  >
+                    AllThingsDoc IMG
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Tools
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Limited tools
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    All tools included
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    All tools included
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Batch processing
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Limited
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Filesize per task
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Limited
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Unlimited
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Unlimited
+                  </td>
+                </tr>
+
+                <tr>
+                  <td
+                    colSpan={4}
+                    className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 font-semibold text-doc-slate dark:text-white"
+                  >
+                    AllThingsDoc Sign
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Self Signed (SES)
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Unlimited
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Unlimited
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Unlimited
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Signature Request (SES)
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Limited
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Unlimited
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Unlimited
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Advanced eSignature (AES)
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    5 Signatures
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Custom Signatures
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Signature management
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Signed document custody
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Audit Trail
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Notifications & reminders
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Custom branding
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Templates
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 pl-10">
+                    Multiple requests
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50 text-slate-400">
+                    No
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                  <td className="py-4 px-6 border-b border-slate-100 dark:border-slate-700/50">
+                    Yes
+                  </td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -414,8 +740,140 @@ const PricingPage: React.FC = () => {
                     What payment methods do you accept?
                   </h4>
                 </div>
+                <div className="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                  <h4 className="font-semibold text-doc-slate dark:text-white flex items-center gap-2">
+                    <HelpCircle className="w-5 h-5 text-cyan-500" />
+                    What if I need to change my plan partway through my contract?
+                  </h4>
+                </div>
+                <div className="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                  <h4 className="font-semibold text-doc-slate dark:text-white flex items-center gap-2">
+                    <HelpCircle className="w-5 h-5 text-cyan-500" />
+                    Can you invoice me?
+                  </h4>
+                </div>
               </div>
             </div>
+            <div className="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 mt-8">
+              <h4 className="font-semibold text-doc-slate dark:text-white flex items-center gap-2 mb-4">
+                Security & Technical Questions
+              </h4>
+              <div className="space-y-4">
+                <div className="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                  <h4 className="font-semibold text-doc-slate dark:text-white flex items-center gap-2">
+                    <HelpCircle className="w-5 h-5 text-cyan-500" />
+                    Is my data safe with AllThingsDoc?
+                  </h4>
+                </div>
+                <div className="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                  <h4 className="font-semibold text-doc-slate dark:text-white flex items-center gap-2">
+                    <HelpCircle className="w-5 h-5 text-cyan-500" />
+                    Will AllThingsDoc work for my industry?
+                  </h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* AllThingsDoc API Section */}
+        <div className="mb-16 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-8 text-center transition-colors">
+          <h2 className="text-3xl font-bold text-doc-slate dark:text-white mb-4">
+            AllThingsDoc API
+          </h2>
+          <p className="text-lg text-slate-600 dark:text-slate-300 mb-4 font-semibold">
+            Automate document processes with AllThingsDoc API
+          </p>
+          <p className="text-slate-600 dark:text-slate-400 mb-8 max-w-2xl mx-auto">
+            Millions of people trust AllThingsDoc to simplify their work with documents. Now, you
+            can access the same tools and infrastructure, built to scale.
+          </p>
+          <button className="px-8 py-3 bg-cyan-600 hover:bg-cyan-700 text-white rounded-xl font-bold transition-colors shadow-sm">
+            See guides
+          </button>
+        </div>
+
+        {/* Stats Section */}
+        <div className="mb-16">
+          <h2 className="text-3xl font-bold text-doc-slate dark:text-white mb-10 text-center">
+            Join the millions of professionals trusting AllThingsDoc
+          </h2>
+          <div className="grid md:grid-cols-4 gap-8 text-center">
+            <div>
+              <div className="text-4xl font-bold text-cyan-600 dark:text-cyan-500 mb-2">#1</div>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                most-used online document software worldwide
+              </p>
+            </div>
+            <div>
+              <div className="text-4xl font-bold text-cyan-600 dark:text-cyan-500 mb-2">4.9</div>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                average rating on Trustpilot
+              </p>
+            </div>
+            <div>
+              <div className="text-4xl font-bold text-cyan-600 dark:text-cyan-500 mb-2">16.5M</div>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                documents processed every day
+              </p>
+            </div>
+            <div>
+              <div className="text-4xl font-bold text-cyan-600 dark:text-cyan-500 mb-2">82%</div>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                cost savings for businesses switching to AllThingsDoc
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Security / Trust Section */}
+        <div className="mb-16 bg-slate-100 dark:bg-slate-800/50 rounded-2xl p-8 text-center border border-slate-200 dark:border-slate-700/50">
+          <h2 className="text-2xl font-bold text-doc-slate dark:text-white mb-4">
+            Your documents are in good hands
+          </h2>
+          <p className="text-slate-600 dark:text-slate-400 mb-8 max-w-2xl mx-auto">
+            Enjoy all the tools you need to work efficiently with your digital documents while
+            keeping your data safe and secure
+          </p>
+          <div className="flex flex-wrap justify-center gap-6 text-slate-400 dark:text-slate-500 font-bold uppercase tracking-wider text-sm">
+            <span>ISO 27001</span>
+            <span>eIDAS</span>
+            <span>GDPR</span>
+            <span>Secure</span>
+          </div>
+        </div>
+
+        {/* Trusted Companies */}
+        <div className="mb-16 text-center">
+          <p className="text-slate-500 dark:text-slate-400 font-medium mb-6 uppercase tracking-wider text-sm">
+            Trusted by well known companies
+          </p>
+          <div className="flex flex-wrap justify-center items-center gap-8 opacity-50 grayscale hover:grayscale-0 transition-all duration-300">
+            {/* Using text representations as placeholders for logos */}
+            <span className="font-bold text-xl text-slate-700 dark:text-slate-300">HP</span>
+            <span className="font-bold text-xl text-slate-700 dark:text-slate-300">LinkedIn</span>
+            <span className="font-bold text-xl text-slate-700 dark:text-slate-300">Philips</span>
+            <span className="font-bold text-xl text-slate-700 dark:text-slate-300">Nestle</span>
+            <span className="font-bold text-xl text-slate-700 dark:text-slate-300">Oracle</span>
+            <span className="font-bold text-xl text-slate-700 dark:text-slate-300">Samsung</span>
+            <span className="font-bold text-xl text-slate-700 dark:text-slate-300">Toyota</span>
+          </div>
+        </div>
+
+        {/* Become Premium Banner */}
+        <div className="bg-doc-slate dark:bg-slate-800 rounded-2xl p-10 text-center relative overflow-hidden mb-16">
+          <div className="relative z-10">
+            <h2 className="text-3xl font-bold text-white mb-4">Become Premium</h2>
+            <p className="text-xl text-slate-300 mb-4 font-semibold">
+              Empower your business with AllThingsDoc
+            </p>
+            <p className="text-slate-400 mb-8 max-w-2xl mx-auto">
+              With AllThingsDoc, you can streamline your document workflows, speed up approvals, and
+              work smarter as a team. It's document management made easy.
+            </p>
+            <button className="px-8 py-3 bg-cyan-600 hover:bg-cyan-500 text-white rounded-xl font-bold transition-colors shadow-sm">
+              Contact Sales
+            </button>
           </div>
         </div>
 
