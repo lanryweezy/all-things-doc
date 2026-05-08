@@ -3,6 +3,7 @@ from fastapi.responses import StreamingResponse
 from typing import List
 import io
 import zipfile
+import asyncio
 
 # Import our processing modules
 from pdf_processing.pdf_utils import (
@@ -22,7 +23,7 @@ async def merge_pdfs_endpoint(files: List[UploadFile] = File(...)):
     try:
         pdf_bytes_list = [await file.read() for file in files]
         
-        merged_pdf = merge_pdfs(pdf_bytes_list)
+        merged_pdf = await asyncio.to_thread(merge_pdfs, pdf_bytes_list)
         
         return StreamingResponse(
             io.BytesIO(merged_pdf),
@@ -45,7 +46,7 @@ async def split_pdf_endpoint(file: UploadFile = File(...), split_points: str = F
         
         split_points_list = parse_split_points(split_points)
         
-        split_pdfs = split_pdf(content, split_points_list)
+        split_pdfs = await asyncio.to_thread(split_pdf, content, split_points_list)
         
         # Create a ZIP file in memory
         zip_buffer = io.BytesIO()
@@ -69,7 +70,7 @@ async def compress_pdf_endpoint(file: UploadFile = File(...)):
     """Compress a PDF file and return it for download."""
     try:
         content = await file.read()
-        compressed_pdf = compress_pdf(content)
+        compressed_pdf = await asyncio.to_thread(compress_pdf, content)
         
         return StreamingResponse(
             io.BytesIO(compressed_pdf),
@@ -86,8 +87,8 @@ async def extract_text_pdf_endpoint(file: UploadFile = File(...), advanced: bool
     try:
         content = await file.read()
         if advanced:
-            return extract_advanced_pdf_data(content)
-        text = extract_text_from_pdf(content)
+            return await asyncio.to_thread(extract_advanced_pdf_data, content)
+        text = await asyncio.to_thread(extract_text_from_pdf, content)
         return {"text": text}
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
@@ -98,7 +99,7 @@ async def extract_text_pdf_endpoint(file: UploadFile = File(...), advanced: bool
 async def summarize_text_endpoint(text: str = Form(...)):
     """Summarize text using open-source model"""
     try:
-        summary = text_processor.summarize_text(text)
+        summary = await asyncio.to_thread(text_processor.summarize_text, text)
         return {"summary": summary}
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
@@ -108,7 +109,7 @@ async def summarize_text_endpoint(text: str = Form(...)):
 async def translate_text_endpoint(text: str = Form(...), target_language: str = Form("es")):
     """Translate text using open-source model"""
     try:
-        translation = text_processor.translate_text(text, target_language)
+        translation = await asyncio.to_thread(text_processor.translate_text, text, target_language)
         return {"translation": translation}
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
@@ -119,7 +120,7 @@ async def ocr_image_endpoint(file: UploadFile = File(...), language: str = "eng"
     """Perform OCR on an image"""
     try:
         content = await file.read()
-        text = ocr_image(content, language)
+        text = await asyncio.to_thread(ocr_image, content, language)
         return {"text": text}
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
@@ -130,7 +131,7 @@ async def ocr_pdf_endpoint(file: UploadFile = File(...), language: str = "eng"):
     """Perform OCR on a PDF"""
     try:
         content = await file.read()
-        text = ocr_pdf(content, language)
+        text = await asyncio.to_thread(ocr_pdf, content, language)
         return {"text": text}
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
@@ -139,7 +140,7 @@ async def ocr_pdf_endpoint(file: UploadFile = File(...), language: str = "eng"):
 async def classify_text_endpoint(text: str = Form(...), candidate_labels: List[str] = Form(...)):
     """Classify text using the Gemini model with a zero-shot approach"""
     try:
-        classification = text_processor.classify_text(text, candidate_labels)
+        classification = await asyncio.to_thread(text_processor.classify_text, text, candidate_labels)
         return classification
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
