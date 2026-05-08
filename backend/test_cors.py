@@ -46,3 +46,31 @@ def test_cors_custom_origins():
     # Cleanup
     del os.environ["ALLOWED_ORIGINS"]
     reload(main)
+
+def test_cors_restricted_methods():
+    """Test that unauthorized methods are blocked by CORS"""
+    reload(main)
+    client = TestClient(main.app)
+
+    # PUT is not allowed
+    response = client.options("/health", headers={
+        "Origin": "http://localhost:5173",
+        "Access-Control-Request-Method": "PUT"
+    })
+    # For OPTIONS (preflight), FastAPI CORSMiddleware returns 200 OK but doesn't include the allow-origin header if the method is rejected
+    assert response.status_code == 200
+    assert response.headers.get("access-control-allow-methods") is None or "PUT" not in response.headers.get("access-control-allow-methods")
+
+def test_cors_restricted_headers():
+    """Test that unauthorized headers are blocked by CORS"""
+    reload(main)
+    client = TestClient(main.app)
+
+    # Custom-Header is not allowed
+    response = client.options("/health", headers={
+        "Origin": "http://localhost:5173",
+        "Access-Control-Request-Method": "POST",
+        "Access-Control-Request-Headers": "Custom-Header"
+    })
+    assert response.status_code == 200
+    assert response.headers.get("access-control-allow-headers") is None or "Custom-Header" not in response.headers.get("access-control-allow-headers")
