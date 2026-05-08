@@ -94,7 +94,7 @@ const PricingPage: React.FC = () => {
             <div className="mb-8">
               <h2 className="text-2xl font-bold text-white mb-2">Premium</h2>
               <p className="text-cyan-100 text-sm mb-6">1 - 25 users</p>
-              <div className="flex items-baseline mb-2">
+              <!-- REMOVED -->
                 <span className="text-4xl font-bold text-white">
                   ${billing === 'monthly' ? '7' : '4'}
                 </span>
@@ -157,15 +157,9 @@ const PricingPage: React.FC = () => {
             <div className="mb-8">
               <h2 className="text-2xl font-bold text-doc-slate dark:text-white mb-2">Business</h2>
               <p className="text-slate-500 dark:text-slate-400 text-sm mb-6">25+ users</p>
-              <div className="flex items-baseline mb-2">
-                <span className="text-4xl font-bold text-doc-slate dark:text-white">
-                  ${billing === 'monthly' ? '15' : '10'}
-                </span>
-                <span className="text-slate-500 dark:text-slate-400 ml-2">/mo</span>
+              <div className="text-4xl font-bold text-doc-slate dark:text-white mb-2">
+                Let's talk
               </div>
-              <p className="text-slate-500 dark:text-slate-400 text-sm">
-                Billed {billing === 'monthly' ? 'monthly' : 'annually ($120/yr)'}
-              </p>
               <p className="text-slate-500 dark:text-slate-400 text-sm mt-2">
                 Scalable solutions for your business with customized pricing.
               </p>
