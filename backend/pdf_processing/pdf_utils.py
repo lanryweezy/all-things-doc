@@ -2,10 +2,8 @@
 PDF processing module using PyMuPDF (fitz) for efficient document operations.
 """
 import fitz  # PyMuPDF
-from typing import List, IO, Dict, Any
+from typing import List, Dict, Any
 import io
-import os
-import tempfile
 
 def merge_pdfs(pdf_files: List[bytes]) -> bytes:
     """
